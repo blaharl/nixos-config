@@ -31,7 +31,6 @@ in
       libqalculate
       lsd
       opencode
-      podman-tui
       posting
       ripgrep
       ripgrep-all # grep from PDF, E-books, Office docs, zip, tar.gz, ...

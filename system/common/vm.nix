@@ -21,6 +21,9 @@
     win-spice
     # gnome.adwaita-icon-theme
     adwaita-icon-theme
+
+    podman-compose
+    podman-tui
   ];
 
   # Manage the virtualisation services

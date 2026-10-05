@@ -170,10 +170,9 @@
 
   services.blueman.enable = true;
 
-  security.rtkit.enable = true; # rsh!
+  security.rtkit.enable = true; # pipewire scheduling
   security.doas.enable = true;
   services.pipewire = {
-    # rsh!
     enable = true;
     alsa.enable = true;
     alsa.support32Bit = true;

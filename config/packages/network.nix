@@ -18,12 +18,10 @@
       signal-desktop
       termshark
       tor-browser
+      transmission_4
       urlscan
       v2ray
       w3m
-      weechat
-      # weechatScripts.weechat-matrix-bridge
-      # weechatScripts.weechat-matrix
       wget
       wireshark
     ];

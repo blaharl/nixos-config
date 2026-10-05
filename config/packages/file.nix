@@ -11,7 +11,6 @@
       gparted
       peazip
       p7zip
-      qbittorrent
       # nfs-utils
       rclone
       sshfs
