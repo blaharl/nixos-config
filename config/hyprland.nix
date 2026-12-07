@@ -18,42 +18,27 @@ in
 
   home = {
     packages = with pkgs; [
-      thunar
-      nwg-look
-
-      pyprland
-
-      wev
-
       aubio
       brightnessctl
-      cliphist
-      ddcutil
-      hyprpicker
+      dux-gop
       inotify-tools
-      libnotify
       jq
+      libnotify
+      nwg-look
       (pass-wayland.withExtensions (ext: with ext; [ pass-otp ]))
-      swappy
-      wireplumber
-      wl-clipboard
-
       polkit_gnome
-
+      pyprland
+      wev
+      wl-clipboard
     ];
     file = {
       ".config/gtk-3.0/bookmarks".source = ./file/hyprland/gtk-3.0_bookmarks_config;
       ".config/hypr".source = symlink "${dotfiles}/hypr/.config/hypr";
-      ".config/DankMaterialShell".source = symlink "${dotfiles}/dms/.config/DankMaterialShell";
+      ".config/dms".source = symlink "${dotfiles}/dms/.config/dms";
+      ".config/dfiles".source = symlink "${dotfiles}/dms/.config/dfiles";
     };
     sessionVariables = {
     };
   };
 
-  programs.dank-material-shell = {
-    enable = true;
-    enableSystemMonitoring = true;
-  };
-
-  programs.dsearch.enable = true;
 }

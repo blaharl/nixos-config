@@ -28,7 +28,7 @@
     users.user = {
       directories = [
         ".dotfiles"
-        ".cache/danksearch"
+        ".cache/dsearch"
         ".cache/goldendict"
         ".cache/tealdeer"
         "Downloads"

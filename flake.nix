@@ -2,19 +2,11 @@
   description = "flake file";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
-    home-manager.url = "github:nix-community/home-manager/release-26.05";
+    home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     impermanence.url = "github:nix-community/impermanence";
-    dms = {
-      url = "github:AvengeMedia/DankMaterialShell/stable";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    danksearch = {
-      url = "github:AvengeMedia/danksearch";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
@@ -44,10 +36,6 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
-              home-manager.sharedModules = [
-                inputs.dms.homeModules.dank-material-shell
-                inputs.danksearch.homeModules.dsearch
-              ];
               home-manager.extraSpecialArgs = { inherit pkgs-unstable; };
               home-manager.users."${username}" = import ./config/desktop.nix;
             }
@@ -63,10 +51,6 @@
             {
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
-              home-manager.sharedModules = [
-                inputs.dms.homeModules.dank-material-shell
-                inputs.danksearch.homeModules.dsearch
-              ];
               home-manager.extraSpecialArgs = { inherit pkgs-unstable; };
               home-manager.users."${username}" = import ./config/laptop.nix;
             }
