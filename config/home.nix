@@ -20,6 +20,7 @@ in
     # plain files is through 'home.file'.
     file = {
       ".config/user-dirs.dirs".source = ./file/common/user-dirs_config.dirs;
+      ".config/mpd".source = symlink "${dotfiles}/mpd/.config/mpd";
 
       "Documents".source = symlink "${home_dir}/Persistent/Documents";
       "Projects".source = symlink "${home_dir}/Persistent/Documents/Projects";

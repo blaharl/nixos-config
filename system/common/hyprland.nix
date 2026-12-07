@@ -7,11 +7,6 @@
   };
 
   services = {
-    xserver = {
-      excludePackages = with pkgs; [
-        xterm
-      ];
-    };
     greetd = {
       enable = true;
       settings = {
@@ -40,34 +35,17 @@
     config.common.default = "*";
   };
 
-  services.tumbler.enable = true; # Thumbnail support for images
+  programs.dux-files.enable = true;
+  programs.dux-shell.enable = true;
+  programs.dux-search.enable = true;
+  programs.dux-calendar.enable = true;
 
-  programs.xfconf.enable = true;
-  programs.thunar.plugins = with pkgs.xfce; [
-    thunar-archive-plugin
-    thunar-volman
-  ];
+  systemd.user.services.dms.environment.XDG_SESSION_TYPE = "wayland";
 
   users.users.user = {
     packages = with pkgs; [
     ];
   };
-
-  environment.systemPackages =
-    let
-      # bypass thunar open with.. requiring specific hardcoded terminals
-      fakeXTerm = pkgs.runCommand "fake-xterm" { } ''
-        mkdir -p "$out/bin"
-        ln -s "${pkgs.kitty}/bin/kitty" "$out/bin/xterm"
-      '';
-    in
-    with pkgs;
-    [
-      (lib.hiPrio fakeXTerm)
-      # (xterm.override {
-      #   xterm = fakeXTerm;
-      #  })
-    ];
 
   powerManagement.resumeCommands = ''
     echo "Connecting to wifi after resuming.."

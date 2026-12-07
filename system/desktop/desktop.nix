@@ -22,7 +22,7 @@
   services.llama-cpp = {
     enable = true;
     package = pkgs.llama-cpp-rocm;
-    port = 8085;
+    settings.port = 8085;
   };
 
   hardware = {

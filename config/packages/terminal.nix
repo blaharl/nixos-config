@@ -68,11 +68,13 @@ in
 
   programs.nushell = {
     enable = true;
+    loadSessionVariables = true;
     shellAliases = userAliases;
   };
 
   programs.fzf = {
     enable = true;
+    historyWidget.command = "";
     defaultOptions = [ ];
   };
 

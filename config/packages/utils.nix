@@ -16,7 +16,6 @@
       keepassxc
       goldendict-ng
       goverlay
-      grim
       inxi
       libreoffice
       lm_sensors
@@ -29,7 +28,6 @@
       onlyoffice-desktopeditors
       pavucontrol
       reth
-      slurp
       stow
       tree-sitter
       mousepad
