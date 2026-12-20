@@ -3,7 +3,9 @@
 {
   home = {
     packages = with pkgs; [
+      cargo
       cargo-binstall
+      clippy
       cmake
       devenv
       gcc
@@ -29,7 +31,8 @@
       python312
       # R
       # rstudio
-      rustup
+      rustc
+      rustfmt
       sqlite
       # stdenv
       trufflehog
@@ -38,6 +41,8 @@
     ];
     file = {
     };
+
+    sessionVariables.RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
   };
 
   programs.emacs = {
