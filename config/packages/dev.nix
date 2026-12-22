@@ -7,6 +7,7 @@
       cargo-binstall
       clippy
       cmake
+      deno
       devenv
       gcc
       gdb
@@ -24,7 +25,9 @@
       lazygit
       libclang
       luarocks
+      nil
       # ninja
+      nixd
       nodejs
       pgcli
       python312

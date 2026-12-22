@@ -31,6 +31,8 @@
       youtube-viewer
     ];
     file = {
+      ".dotfiles/mpv/.config/mpv/scripts/mpris.so".source =
+        "${pkgs.mpvScripts.mpris}/share/mpv/scripts/mpris.so";
     };
   };
 }
