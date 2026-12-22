@@ -18,7 +18,6 @@
       gitleaks
       gnumake
       go
-      hugo
       insomnia
       jjui
       jujutsu
@@ -38,6 +37,7 @@
       trufflehog
       typst
       uv
+      zola
     ];
     file = {
     };
