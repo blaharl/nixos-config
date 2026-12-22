@@ -24,7 +24,9 @@
       lazygit
       libclang
       luarocks
+      nil
       # ninja
+      nixd
       nodejs
       pgcli
       python312
